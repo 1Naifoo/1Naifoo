@@ -1,4 +1,12 @@
-<h1 align="center">Naif</h1>
+<p align="center">
+  <a href="https://github.com/1Naifoo">
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=e3b341&fontSize=80&height=120&width=700&text=Naif&textBg=false" alt="Naif" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=28&pause=1000&color=e3b341&center=true&vCenter=true&width=420&height=48&lines=Software%20Engineer;Full-Stack%20Web%20%26%20Mobile;Alhamdulilah%20%3C3" alt="Typing headlines" />
+</p>
 <p align="center">Full-stack software engineer · Web &amp; mobile · AI-powered apps</p>
 
 <p align="center">
